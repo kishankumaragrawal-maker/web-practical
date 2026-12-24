@@ -12,7 +12,7 @@
 ## Live Website (GitHub Pages)
 
 Open all practicals from one place:  
-[[ kishankumaragrawal-maker/web-practical](https://github.com/kishankumaragrawal-maker/web-practical)](https://github.com/kishankumaragrawal-maker/web-practical)
+https://kishankumaragrawal-maker.github.io/web-practical/?utm_source=chatgpt.com
 
 ## List of Practicals
 
