@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- This page gives information about Chitrakote Waterfall -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Information</title>
+    <style>
+body{font-family:Arial,sans-serif;max-width:700px;margin:20px auto;padding:20px;background:#eef4fb;line-height:1.6}
+h1{color:#1a3c6e;text-align:center}
+button,input[type=submit],input[type=reset]{background:#1a3c6e;color:white;border:0;border-radius:5px;padding:8px 15px;cursor:pointer;transition:0.3s}
+button:hover,input[type=submit]:hover,input[type=reset]:hover{background:#e67e22;transform:scale(1.05)}
+input,select{padding:7px;border:1px solid #999;border-radius:5px}
+input:focus,select:focus{border-color:#e67e22;outline:none}
+li{background:white;margin:5px;padding:8px;list-style:none;border-left:4px solid #e67e22;transition:0.3s}
+li:hover{transform:translateX(10px)}
+    body{text-align:center;background:linear-gradient(135deg,#e0ecff,#fff4e6);min-height:100vh}
+h1{text-align:center;background:#1a3c6e;color:white;padding:15px;border-radius:10px}
+h2,h3{text-align:center;color:#1a3c6e}
+p{text-align:center}
+p{background:white;padding:15px;border-radius:10px}
+ul{padding:0}
+li{text-align:center}
+body { background: rgba(255,255,255,0.88); min-height: 80vh; max-width: 750px; margin: 30px auto; padding: 20px; border-radius: 15px; }
+</style>
+</head>
+<body>
+    <h1>Chitrakote Waterfall</h1>
+    <h2>About the Place</h2>
+    <p><b>Chitrakote</b> is a famous waterfall in the <i>Bastar district</i> of Chhattisgarh.<br>
+    It is on the Indravati river and is near Jagdalpur.</p>
+    <p>The waterfall is wide and looks like a horseshoe.<br>
+    The best time to see it is <u>during and just after the monsoon</u>.</p>
+    <hr>
+    <button onclick="toggle()">Show / Hide Places</button>
+    <div id="places">
+    <h3>Places to Visit</h3>
+    <ul>
+        <li>Tirathgarh Waterfall</li>
+        <li>Kutumsar Cave</li>
+        <li>Kanger Valley National Park</li>
+    </ul>
+    </div>
+    <script>
+        function toggle() {
+            var p = document.getElementById("places");
+            p.style.display = p.style.display === "none" ? "block" : "none";
+        }
+    </script>
+</body>
+</html>

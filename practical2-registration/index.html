@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+    <style>
+body{font-family:Arial,sans-serif;max-width:700px;margin:20px auto;padding:20px;background:#eef4fb;line-height:1.6}
+h1{color:#1a3c6e;text-align:center}
+button,input[type=submit],input[type=reset]{background:#1a3c6e;color:white;border:0;border-radius:5px;padding:8px 15px;cursor:pointer;transition:0.3s}
+button:hover,input[type=submit]:hover,input[type=reset]:hover{background:#e67e22;transform:scale(1.05)}
+input,select{padding:7px;border:1px solid #999;border-radius:5px}
+input:focus,select:focus{border-color:#e67e22;outline:none}
+form{background:white;padding:20px;border-radius:10px;box-shadow:0 0 10px #bbb}
+#msg{color:green;font-weight:bold;text-align:center}
+    body{text-align:center;background:linear-gradient(135deg,#e0ecff,#fff4e6);min-height:100vh}
+h1{text-align:center;background:#1a3c6e;color:white;padding:15px;border-radius:10px}
+h2,h3{text-align:center;color:#1a3c6e}
+p{text-align:center}
+form{text-align:left;max-width:350px;margin:auto}
+input:not([type=checkbox]):not([type=submit]):not([type=reset]),select{width:100%;box-sizing:border-box}
+body { background: rgba(255,255,255,0.88); min-height: 80vh; max-width: 750px; margin: 30px auto; padding: 20px; border-radius: 15px; }
+</style>
+</head>
+<body>
+    <h1>Tech Fest Registration</h1>
+    <p>Our college Tech Fest has coding, quiz and poster events. Fill the form to take part.</p>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" required><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" required><br><br>
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" pattern="[0-9]{10}" title="Enter 10 digits" required><br><br>
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" required><br><br>
+        <label for="event">Event Category:</label><br>
+        <select id="event" required>
+            <option value="">Select</option>
+            <option>Coding</option>
+            <option>Quiz</option>
+            <option>Poster Making</option>
+        </select><br><br>
+        <input type="checkbox" id="terms" required>
+        <label for="terms">I accept the terms and conditions</label><br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+    <p id="msg"></p>
+    <script>
+        var form = document.querySelector("form");
+        var msg = document.getElementById("msg");
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            msg.textContent = "Thank you " + document.getElementById("name").value + ", you are registered!";
+        });
+        form.addEventListener("reset", function () {
+            msg.textContent = "";
+        });
+    </script>
+</body>
+</html>

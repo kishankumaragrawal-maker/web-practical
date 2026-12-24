@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annual Tech Fest</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Annual Tech Fest</h1>
+    <nav>
+        <a href="#details">Details</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <img src="images/banner.svg" alt="Tech Fest banner">
+    <h2 id="details">Event Details</h2>
+    <p>Date: 15 February 2027</p>
+    <p>Venue: College Auditorium, Bhilai</p>
+    <button onclick="daysLeft()">Days Left</button>
+    <p id="days"></p>
+    <script>
+        function daysLeft() {
+            var d = Math.ceil((new Date(2027, 1, 15) - new Date()) / 86400000);
+            document.getElementById("days").textContent = d > 0 ? d + " days to go!" : "Event date has arrived!";
+        }
+    </script>
+    <h2 id="schedule">Schedule</h2>
+    <table>
+        <tr><th>Time</th><th>Activity</th></tr>
+        <tr><td>10:00 AM</td><td>Opening</td></tr>
+        <tr><td>11:00 AM</td><td>Coding Contest</td></tr>
+        <tr><td>2:00 PM</td><td>Quiz</td></tr>
+        <tr><td>4:00 PM</td><td>Prize Distribution</td></tr>
+    </table>
+    <h2 id="contact">Contact</h2>
+    <p>Email: techfest@example.com</p>
+    <p>Phone: 9XXXXXXXXX</p>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <style>
+body{font-family:Arial,sans-serif;max-width:700px;margin:20px auto;padding:20px;background:#eef4fb;line-height:1.6}
+h1{color:#1a3c6e;text-align:center}
+button,input[type=submit],input[type=reset]{background:#1a3c6e;color:white;border:0;border-radius:5px;padding:8px 15px;cursor:pointer;transition:0.3s}
+button:hover,input[type=submit]:hover,input[type=reset]:hover{background:#e67e22;transform:scale(1.05)}
+input,select{padding:7px;border:1px solid #999;border-radius:5px}
+input:focus,select:focus{border-color:#e67e22;outline:none}
+body{text-align:center}
+button{margin:4px}
+#result{background:white;padding:10px;border-radius:8px}
+    body{text-align:center;background:linear-gradient(135deg,#e0ecff,#fff4e6);min-height:100vh}
+h1{text-align:center;background:#1a3c6e;color:white;padding:15px;border-radius:10px}
+h2,h3{text-align:center;color:#1a3c6e}
+p{text-align:center}
+input{text-align:center;margin:4px}
+body { background: rgba(255,255,255,0.88); min-height: 80vh; max-width: 750px; margin: 30px auto; padding: 20px; border-radius: 15px; }
+</style>
+</head>
+<body>
+    <h1>Simple Calculator</h1>
+    <input type="number" id="num1" placeholder="First number">
+    <input type="number" id="num2" placeholder="Second number">
+    <br><br>
+    <button id="add">Add</button>
+    <button id="sub">Subtract</button>
+    <button id="mul">Multiply</button>
+    <button id="div">Divide</button>
+    <button id="clear">Clear</button>
+    <h3 id="result"></h3>
+    <script>
+function getA() {
+    return Number(document.getElementById("num1").value);
+}
+function getB() {
+    return Number(document.getElementById("num2").value);
+}
+function show(value) {
+    document.getElementById("result").textContent = "Result: " + value;
+}
+function add() {
+    show(getA() + getB());
+}
+function subtract() {
+    show(getA() - getB());
+}
+function multiply() {
+    show(getA() * getB());
+}
+function divide() {
+    if (getB() === 0) {
+        show("Cannot divide by zero");
+    } else {
+        show(getA() / getB());
+    }
+}
+document.getElementById("add").addEventListener("click", add);
+document.getElementById("sub").addEventListener("click", subtract);
+document.getElementById("mul").addEventListener("click", multiply);
+document.getElementById("div").addEventListener("click", divide);
+function clearAll() {
+    document.getElementById("num1").value = "";
+    document.getElementById("num2").value = "";
+    document.getElementById("result").textContent = "";
+}
+document.getElementById("clear").addEventListener("click", clearAll);
+</script>
+</body>
+</html>
