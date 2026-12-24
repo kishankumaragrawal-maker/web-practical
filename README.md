@@ -12,7 +12,7 @@
 ## Live Website (GitHub Pages)
 
 Open all practicals from one place:  
-[https://kishankumaragrawal-maker.github.io/web-practical/](https://github.com/kishankumaragrawal-maker/web-practical/blob/main/README.md)
+ kishankumaragrawal-maker/web-practical
 
 ## List of Practicals
 
